@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/btn_tres"
+        android:layout_width="91dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="304dp"
+        android:text="3"
+        app:layout_constraintEnd_toStartOf="@+id/btn_mais"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/btn_dois"
+        app:layout_constraintTop_toBottomOf="@+id/mostrarTexto" />
+
+    <Button
+        android:id="@+id/btn_sete"
+        android:layout_width="91dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:text="7"
+        app:layout_constraintEnd_toStartOf="@+id/btn_oito"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_quatro" />
+
+    <Button
+        android:id="@+id/btn_dois"
+        android:layout_width="91dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="304dp"
+        android:text="2"
+        app:layout_constraintEnd_toStartOf="@+id/btn_tres"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/btn_um"
+        app:layout_constraintTop_toBottomOf="@+id/mostrarTexto" />
+
+    <Button
+        android:id="@+id/btn_cinco"
+        android:layout_width="91dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="4dp"
+        android:text="5"
+        app:layout_constraintEnd_toStartOf="@+id/btn_seis"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/btn_quatro"
+        app:layout_constraintTop_toBottomOf="@+id/btn_dois" />
+
+    <Button
+        android:id="@+id/btn_quatro"
+        android:layout_width="91dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="4dp"
+        android:text="4"
+        app:layout_constraintEnd_toStartOf="@+id/btn_cinco"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_um" />
+
+    <Button
+        android:id="@+id/btn_nove"
+        android:layout_width="91dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:text="9"
+        app:layout_constraintEnd_toStartOf="@+id/btn_multi"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/btn_oito"
+        app:layout_constraintTop_toBottomOf="@+id/btn_seis" />
+
+    <Button
+        android:id="@+id/btn_zero"
+        android:layout_width="91dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="8dp"
+        android:text="0"
+        app:layout_constraintEnd_toStartOf="@+id/btn_multi"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_sete" />
+
+    <Button
+        android:id="@+id/btn_seis"
+        android:layout_width="91dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="4dp"
+        android:text="6"
+        app:layout_constraintEnd_toStartOf="@+id/btn_menos"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/btn_cinco"
+        app:layout_constraintTop_toBottomOf="@+id/btn_tres" />
+
+    <Button
+        android:id="@+id/btn_oito"
+        android:layout_width="91dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:text="8"
+        app:layout_constraintEnd_toStartOf="@+id/btn_nove"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/btn_sete"
+        app:layout_constraintTop_toBottomOf="@+id/btn_cinco" />
+
+    <Button
+        android:id="@+id/btn_um"
+        android:layout_width="91dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="304dp"
+        android:text="1"
+        app:layout_constraintEnd_toStartOf="@+id/btn_dois"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/mostrarTexto" />
+
+    <Button
+        android:id="@+id/btn_multi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="*"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/btn_nove"
+        app:layout_constraintTop_toBottomOf="@+id/btn_divisao" />
+
+    <Button
+        android:id="@+id/btn_divisao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="/"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.55"
+        app:layout_constraintStart_toEndOf="@+id/btn_nove"
+        app:layout_constraintTop_toBottomOf="@+id/btn_menos" />
+
+    <Button
+        android:id="@+id/btn_mais"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="304dp"
+        android:text="+"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/btn_tres"
+        app:layout_constraintTop_toBottomOf="@+id/mostrarTexto" />
+
+    <Button
+        android:id="@+id/btn_menos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="-"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/btn_seis"
+        app:layout_constraintTop_toBottomOf="@+id/btn_mais" />
+
+    <Button
+        android:id="@+id/btn__igual"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="="
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.925"
+        app:layout_constraintStart_toEndOf="@+id/btn_zero"
+        app:layout_constraintTop_toBottomOf="@+id/btn_multi" />
+
+    <TextView
+        android:id="@+id/mostrarTexto"
+        android:layout_width="385dp"
+        android:layout_height="81dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="610dp"
+        android:textAlignment="center"
+        android:textSize="60sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
